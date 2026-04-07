@@ -1,9 +1,8 @@
 import { useState } from "react";
+import MovieList from "./components/MovieList";
 
 function App() {
   const [count, setCount] = useState(0);
-
-  const movies = ["Interstellar", "Inception", "Parasite"];
 
   return (
     <div>
@@ -14,12 +13,7 @@ function App() {
         좋아요 +
       </button>
 
-      <h2>영화 리스트</h2>
-      <ul>
-        {movies.map((movie, index) => (
-          <li key={index}>{movie}</li>
-        ))}
-      </ul>
+      <MovieList />
     </div>
   );
 }
